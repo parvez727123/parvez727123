@@ -70,7 +70,7 @@ The contribution snake below is generated from the real GitHub contribution cale
 ## Contact
 
 - GitHub: [@parvez727123](https://github.com/parvez727123)
-- LinkedIn: _Add your LinkedIn profile URL after sharing it._
+- LinkedIn: [linkedin.com/in/parvez-khan-a4b58921b](https://www.linkedin.com/in/parvez-khan-a4b58921b/)
 
 ---
 
