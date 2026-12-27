@@ -61,13 +61,11 @@ A separate business-management application built with React, Vite, Express, Fire
 
 GitHub shows live public repository counts and the contribution graph on the [profile page](https://github.com/parvez727123). Private-repository activity may not be visible publicly.
 
-The contribution snake is generated from the real GitHub contribution calendar by the bundled workflow. Its image is intentionally not embedded until the profile repository exists and the workflow has produced the first asset, so this draft does not display a broken image.
+The contribution snake below is generated from the real GitHub contribution calendar by the bundled workflow.
 
-<!-- After the first successful workflow run, uncomment the snake image:
 <p align="center">
   <img src="https://raw.githubusercontent.com/parvez727123/parvez727123/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake generated from the GitHub contribution calendar" width="100%" />
 </p>
--->
 
 ## Contact
 
